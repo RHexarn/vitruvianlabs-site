@@ -1,0 +1,444 @@
+/* VITRUVIAN — Greco-Futurist Sacred Architecture Design Tokens */
+
+:root {
+  color-scheme: dark;
+
+  /* Obsidian & Marble Surfaces */
+  --bg-obsidian: #090C10;
+  --bg-marble: #0E131A;
+  --bg-basalt: #141A23;
+  --bg-elevated: #1B2330;
+
+  /* Ionic & Electrum Hairlines */
+  --line-ionic: #242E3D;
+  --line-gold: rgba(212, 175, 106, 0.26);
+
+  /* Ink Hierarchy */
+  --text-ivory: #F0E8D8;
+  --text-alabaster: #C9C0AF;
+  --text-muted: #8E96A4;
+
+  /* Metallic Accents */
+  --accent-electrum: #D4AF6A;
+  --accent-bronze: #B88A44;
+
+  /* Epistemic Semantic States */
+  --state-verdigris: #56C2A8;
+  --state-terracotta: #E06D53;
+  --state-aegean: #5DA9D6;
+  --state-amber: #E5A95C;
+
+  /* Subtle Surface Tints */
+  --tint-electrum: rgba(212, 175, 106, 0.08);
+  --tint-verdigris: rgba(86, 194, 168, 0.10);
+  --tint-terracotta: rgba(224, 109, 83, 0.10);
+  --tint-aegean: rgba(93, 169, 214, 0.10);
+  --tint-amber: rgba(229, 169, 92, 0.11);
+
+  /* Fibonacci Spacing Scale */
+  --space-1: 5px;
+  --space-2: 8px;
+  --space-3: 13px;
+  --space-4: 21px;
+  --space-5: 34px;
+  --space-6: 55px;
+  --space-7: 89px;
+
+  /* Architecture Motion */
+  --ease-architectural: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-mid: 380ms;
+  --dur-slow: 900ms;
+
+  /* Radii — Carved Stone */
+  --radius-stone: 2px;
+}
+
+/* Base Canvas */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-obsidian);
+  color: var(--text-ivory);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  font-size: 14.5px;
+  line-height: 1.618;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Single soft chiaroscuro radial light pool */
+.vitruvian-canvas {
+  position: relative;
+  min-height: 100vh;
+  background-color: var(--bg-obsidian);
+  background-image: radial-gradient(60% 45% at 50% 0%, rgba(212, 175, 106, 0.065), transparent 70%);
+  background-attachment: fixed;
+}
+
+/* Typography Families */
+.font-temple {
+  font-family: 'Cinzel', 'Trajan Pro', 'Palatino Linotype', Georgia, serif;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+.font-temple-bold {
+  font-family: 'Cinzel', 'Trajan Pro', 'Palatino Linotype', Georgia, serif;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', 'Palatino Linotype', Georgia, serif;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.font-body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  font-size: 14.5px;
+  line-height: 1.618;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', 'Cascadia Mono', 'Consolas', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Fluted Horizontal Gold-Fade Divider */
+.divider-fluted {
+  height: 1px;
+  width: 100%;
+  border: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(212, 175, 106, 0.14) 18%,
+    rgba(212, 175, 106, 0.36) 50%,
+    rgba(212, 175, 106, 0.14) 82%,
+    transparent 100%
+  );
+}
+
+/* Carved-Stone Card */
+.card-stone {
+  background-color: var(--bg-marble);
+  border: 1px solid var(--line-ionic);
+  border-radius: var(--radius-stone);
+  transition:
+    border-color var(--dur-fast) var(--ease-architectural),
+    background-color var(--dur-fast) var(--ease-architectural);
+}
+
+.card-stone:hover {
+  border-color: rgba(212, 175, 106, 0.22);
+}
+
+.card-basalt {
+  background-color: var(--bg-basalt);
+  border: 1px solid var(--line-ionic);
+  border-radius: var(--radius-stone);
+}
+
+/* Focal Card — delicate 8px electrum L-brackets ONLY on focal cards */
+.card-focal {
+  position: relative;
+  background-color: var(--bg-marble);
+  border: 1px solid var(--line-ionic);
+  border-radius: var(--radius-stone);
+}
+
+.card-focal::before,
+.card-focal::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  pointer-events: none;
+  border-color: var(--accent-electrum);
+  border-style: solid;
+  opacity: 0.72;
+}
+
+.card-focal::before {
+  top: -1px;
+  left: -1px;
+  border-width: 1px 0 0 1px;
+}
+
+.card-focal::after {
+  bottom: -1px;
+  right: -1px;
+  border-width: 0 1px 1px 0;
+}
+
+/* Secondary inner bracket helper for full 4-corner focal card */
+.focal-corners {
+  position: relative;
+}
+
+.focal-corners::before,
+.focal-corners::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  pointer-events: none;
+  border-color: var(--accent-electrum);
+  border-style: solid;
+  opacity: 0.72;
+}
+
+.focal-corners::before {
+  top: -1px;
+  right: -1px;
+  border-width: 1px 1px 0 0;
+}
+
+.focal-corners::after {
+  bottom: -1px;
+  left: -1px;
+  border-width: 0 0 1px 1px;
+}
+
+/* Subtle architectural transitions */
+.vitruvian-transition {
+  transition-property: color, background-color, border-color, opacity, transform;
+  transition-duration: var(--dur-mid);
+  transition-timing-function: var(--ease-architectural);
+}
+
+.vitruvian-transition-fast {
+  transition-property: color, background-color, border-color, opacity, transform;
+  transition-duration: var(--dur-fast);
+  transition-timing-function: var(--ease-architectural);
+}
+
+@keyframes vitruvian-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-vitruvian-in {
+  animation: vitruvian-fade-in var(--dur-mid) var(--ease-architectural) both;
+}
+
+@keyframes vitruvian-pulse-soft {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.animate-heartbeat {
+  animation: vitruvian-pulse-soft 2.4s var(--ease-architectural) infinite;
+}
+
+/* Buttons */
+.btn-electrum {
+  background-color: var(--accent-electrum);
+  color: #090C10;
+  border: 1px solid var(--accent-electrum);
+  border-radius: var(--radius-stone);
+  font-weight: 600;
+  transition:
+    background-color var(--dur-fast) var(--ease-architectural),
+    border-color var(--dur-fast) var(--ease-architectural),
+    opacity var(--dur-fast) var(--ease-architectural);
+}
+
+.btn-electrum:hover:not(:disabled) {
+  background-color: #DEC084;
+  border-color: #DEC084;
+}
+
+.btn-electrum:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-ionic {
+  background-color: var(--bg-basalt);
+  color: var(--text-ivory);
+  border: 1px solid var(--line-ionic);
+  border-radius: var(--radius-stone);
+  transition:
+    border-color var(--dur-fast) var(--ease-architectural),
+    background-color var(--dur-fast) var(--ease-architectural),
+    color var(--dur-fast) var(--ease-architectural);
+}
+
+.btn-ionic:hover:not(:disabled) {
+  border-color: var(--line-gold);
+  background-color: var(--bg-elevated);
+}
+
+.btn-ionic:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Focus visibility */
+:focus-visible {
+  outline: 1px solid var(--accent-electrum);
+  outline-offset: 2px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-obsidian);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #242E3D;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #36445A;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* KaTeX dark-theme harmony */
+.katex {
+  color: var(--text-ivory);
+  font-size: 1.02em;
+}
+.katex-display {
+  margin: 0.75em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 6px 0;
+}
+
+/* Epistemic tint & electrum hairline utility classes (used across views/viz) */
+.bg-tint-electrum {
+  background-color: var(--tint-electrum);
+}
+.bg-tint-verdigris {
+  background-color: var(--tint-verdigris);
+}
+.bg-tint-terracotta {
+  background-color: var(--tint-terracotta);
+}
+.bg-tint-aegean {
+  background-color: var(--tint-aegean);
+}
+.bg-tint-amber {
+  background-color: var(--tint-amber);
+}
+.border-gold {
+  border-color: var(--line-gold);
+}
+.border-gold\/30 {
+  border-color: rgba(212, 175, 106, 0.30);
+}
+.border-gold\/35 {
+  border-color: rgba(212, 175, 106, 0.35);
+}
+.border-gold\/40 {
+  border-color: rgba(212, 175, 106, 0.40);
+}
+.border-gold\/50 {
+  border-color: rgba(212, 175, 106, 0.50);
+}
+
+/* =========================================================================
+   SYBIL MODE — Sanctum Palette ("one who sees the hidden")
+   Inherits the exact Sanctum Obsidian / Marble / Electrum / Verdigris tokens.
+   ========================================================================= */
+
+/* Sybil toggle control */
+.wildcard-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: var(--radius-stone);
+  border: 1px solid var(--line-ionic);
+  background: transparent;
+  color: var(--text-muted);
+  font-family: 'JetBrains Mono', 'Cascadia Mono', 'Consolas', monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  transition:
+    color var(--dur-fast) var(--ease-architectural),
+    border-color var(--dur-fast) var(--ease-architectural),
+    background-color var(--dur-fast) var(--ease-architectural),
+    box-shadow var(--dur-mid) var(--ease-architectural);
+}
+.wildcard-toggle:hover {
+  color: var(--accent-electrum);
+  border-color: rgba(212, 175, 106, 0.45);
+}
+.wildcard-toggle[aria-pressed='true'] {
+  color: var(--accent-electrum);
+  border-color: rgba(212, 175, 106, 0.65);
+  background: var(--tint-electrum);
+  box-shadow: 0 0 12px rgba(212, 175, 106, 0.16), inset 0 0 6px rgba(212, 175, 106, 0.08);
+}
+
+/* Novelty / dark-space pills (Sanctum semantic hues) */
+.pill-dark-space,
+.pill-novel,
+.pill-known,
+.pill-junk {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 1px 6px;
+  border-radius: 2px;
+  border: 1px solid;
+  font-family: 'JetBrains Mono', 'Cascadia Mono', 'Consolas', monospace;
+  font-size: 9.5px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.pill-dark-space {
+  color: var(--accent-electrum);
+  border-color: rgba(212, 175, 106, 0.55);
+  background: var(--tint-electrum);
+}
+.pill-novel {
+  color: var(--state-verdigris);
+  border-color: rgba(86, 194, 168, 0.45);
+  background: var(--tint-verdigris);
+}
+.pill-known {
+  color: var(--text-muted);
+  border-color: var(--line-ionic);
+  background: rgba(20, 26, 35, 0.6);
+}
+.pill-junk {
+  color: var(--state-terracotta);
+  border-color: rgba(224, 109, 83, 0.50);
+  background: var(--tint-terracotta);
+}

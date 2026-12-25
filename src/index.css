@@ -1,0 +1,93 @@
+@import './theme/tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    border-color: var(--line-ionic);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-obsidian);
+    color: var(--text-ivory);
+    overflow-x: hidden;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font-family: inherit;
+  }
+}
+
+/* Subtle slow Astrolabe rotation for hero geometric backdrop */
+@keyframes astrolabe-drift {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.astrolabe-spin-slow {
+  animation: astrolabe-drift 180s linear infinite;
+}
+
+.astrolabe-spin-reverse {
+  animation: astrolabe-drift 240s linear infinite reverse;
+}
+
+/* Crisp carved-stone epistemic badges */
+.badge-epistemic {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  border-radius: 2px;
+  border: 1px solid;
+  font-family: 'JetBrains Mono', 'Cascadia Mono', 'Consolas', monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.badge-verdigris {
+  color: var(--state-verdigris);
+  border-color: rgba(86, 194, 168, 0.45);
+  background: var(--tint-verdigris);
+}
+
+.badge-electrum {
+  color: var(--accent-electrum);
+  border-color: rgba(212, 175, 106, 0.48);
+  background: var(--tint-electrum);
+}
+
+.badge-aegean {
+  color: var(--state-aegean);
+  border-color: rgba(93, 169, 214, 0.45);
+  background: var(--tint-aegean);
+}
+
+.badge-amber {
+  color: var(--state-amber);
+  border-color: rgba(229, 169, 92, 0.45);
+  background: var(--tint-amber);
+}
+
+.badge-terracotta {
+  color: var(--state-terracotta);
+  border-color: rgba(224, 109, 83, 0.45);
+  background: var(--tint-terracotta);
+}
