@@ -57,14 +57,14 @@ export const EngineeringPage: React.FC<EngineeringPageProps> = ({ onNavigate }) 
         <div className="max-w-3xl space-y-4">
           <div className="badge-epistemic badge-aegean">
             <ShieldCheck className="h-3.5 w-3.5" />
-            <span>PROSUMER · RESEARCH &amp; SAFETY ENGINEERING</span>
+            <span>AI SAFETY · CYBERSECURITY · PROSUMER ENGINEERING</span>
           </div>
           <h1 className="font-temple text-3xl sm:text-4xl text-ivory">
-            Safety Micro-Kernels &amp; Discovery Systems
+            AI Safety, Cybersecurity &amp; Discovery Systems
           </h1>
           <p className="font-editorial text-xl italic text-alabaster">
-            Formally verified runtime shields and scientific discovery software—intentionally kept
-            separate from our consumer 3D &amp; gaming plugins.
+            Formally verified AI-agent airlocks, memory-safe protocol defenses, and scientific
+            discovery software—intentionally kept separate from our consumer 3D &amp; gaming plugins.
           </p>
         </div>
 
@@ -228,10 +228,11 @@ export const EngineeringPage: React.FC<EngineeringPageProps> = ({ onNavigate }) 
             Private Programs Available Under NDA
           </h3>
           <p className="text-sm text-alabaster leading-relaxed">
-            Beyond our public Zenodo releases, Vitruvian Labs maintains active internal programs in
-            verified industrial/drone networking, passive radiative optics, and computational
-            chemistry. Structures, CAD files, and source code remain private prior to patent filing
-            or licensed partner transfer.
+            Beyond our public Zenodo releases, Vitruvian Labs maintains active internal product
+            pipelines in AI safety guardrails, memory-safe cybersecurity &amp; industrial protocol
+            verification, passive radiative optics, and computational chemistry. Proprietary source
+            code, structures, and CAD files remain private prior to patent filing or licensed
+            partner transfer.
           </p>
         </div>
         <a

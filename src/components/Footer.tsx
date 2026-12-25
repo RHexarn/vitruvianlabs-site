@@ -44,7 +44,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <ul className="space-y-2 text-sm">
               {[
                 { route: '/research' as RouteId, label: 'Published Research (Zenodo)' },
-                { route: '/engineering' as RouteId, label: 'Prosumer & Safety Engineering' },
+                { route: '/engineering' as RouteId, label: 'AI Safety, Cybersecurity & Engineering' },
                 { route: '/studio' as RouteId, label: 'Consumer & Creator Studio' },
                 { route: '/mission' as RouteId, label: 'Mission, Epistemics & Contact' },
               ].map((link) => (

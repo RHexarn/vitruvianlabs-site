@@ -46,8 +46,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 An independent scientific &amp; formal-engineering lab building{' '}
                 <strong className="text-ivory font-medium">Vitruvian</strong>—an adversarial
                 multi-branch discovery engine wired to 23 deterministic scientific and formal
-                verifiers—to produce independently reproducible breakthroughs in quantum error
-                correction, proof-carrying safety micro-kernels, and precision creator software.
+                verifiers—to ship verifiable software in{' '}
+                <strong className="text-ivory font-medium">AI safety &amp; cybersecurity</strong>,
+                reproducible quantum error correction, and precision 3D creator tools.
               </p>
 
               <div className="flex flex-wrap items-center gap-3.5 pt-2">
@@ -64,7 +65,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                   onClick={() => onNavigate('/engineering')}
                   className="btn-ionic inline-flex items-center gap-2 px-5 py-3 text-xs uppercase tracking-[0.1em]"
                 >
-                  <span>Prosumer &amp; Safety</span>
+                  <span>AI Safety &amp; Cybersecurity</span>
                 </button>
                 <button
                   type="button"
@@ -157,22 +158,22 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
             </button>
           </div>
 
-          {/* Pillar 2: Prosumer & Safety Engineering */}
+          {/* Pillar 2: AI Safety, Cybersecurity & Prosumer Engineering */}
           <div className="card-stone p-6 flex flex-col justify-between">
             <div className="space-y-4">
               <div className="flex items-center justify-between">
                 <ShieldCheck className="h-5 w-5 text-aegean" />
-                <span className="badge-epistemic badge-aegean">Prosumer · Safety</span>
+                <span className="badge-epistemic badge-aegean">AI Safety · Cybersecurity</span>
               </div>
-              <h3 className="font-temple text-lg text-ivory">Engineering &amp; Prosumer</h3>
+              <h3 className="font-temple text-lg text-ivory">AI Safety &amp; Cybersecurity</h3>
               <p className="text-sm text-alabaster leading-relaxed">
-                Formal-methods safety micro-kernels and discovery infrastructure:{' '}
+                Formally verified runtime shields, agent airlocks, and discovery infrastructure:{' '}
                 <strong className="text-ivory">SimplexBarrier-PCC v6.1</strong> (ISO C99 + Lean 4 +
                 8-flag CTF) and the <strong className="text-ivory">Vitruvian v0.8</strong>{' '}
                 scientific workbench.
               </p>
               <div className="flex flex-wrap gap-1.5 pt-1">
-                {['Lean 4', 'Z3 SMT', 'ISO C99', '23 Verifiers'].map((chip) => (
+                {['AI Safety', 'Cybersecurity', 'Lean 4 / Z3', 'ISO C99'].map((chip) => (
                   <span
                     key={chip}
                     className="rounded-stone border border-ionic bg-basalt px-2 py-0.5 font-mono text-[10.5px] text-muted"
@@ -187,7 +188,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               onClick={() => onNavigate('/engineering')}
               className="mt-6 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-aegean hover:text-ivory transition-colors"
             >
-              <span>Explore Safety &amp; Workbench</span>
+              <span>Explore AI Safety &amp; Workbench</span>
               <ArrowRight className="h-3.5 w-3.5" />
             </button>
           </div>

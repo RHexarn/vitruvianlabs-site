@@ -27,7 +27,7 @@ function parseRoute(pathname: string): RouteId {
 const ROUTE_TITLES: Record<RouteId, string> = {
   '/': 'VITRUVIAN LABS — First-Principles Scientific Discovery & Verification',
   '/research': 'Published Research (Zenodo & GitHub) — VITRUVIAN LABS',
-  '/engineering': 'Prosumer & Safety Engineering — VITRUVIAN LABS',
+  '/engineering': 'AI Safety, Cybersecurity & Engineering — VITRUVIAN LABS',
   '/studio': 'Creator & 3D Studio — VITRUVIAN LABS',
   '/mission': 'Mission, Epistemics & Contact — VITRUVIAN LABS',
 };

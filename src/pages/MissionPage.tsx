@@ -27,9 +27,9 @@ const CONTACT_CHANNELS = [
     subject: 'Peer Review / Verification Inquiry',
   },
   {
-    title: 'Commercial & OEM Licensing',
-    desc: 'Integrating SimplexBarrier-PCC, commissioning Vitruvian Workbench access, or NDA licensing.',
-    subject: 'Commercial / OEM Licensing Inquiry',
+    title: 'AI Safety, Cybersecurity & OEM Licensing',
+    desc: 'Integrating SimplexBarrier-PCC, memory-safe cybersecurity parsers, Vitruvian Workbench access, or NDA licensing.',
+    subject: 'AI Safety / Cybersecurity / OEM Licensing Inquiry',
   },
   {
     title: 'Creator Studio & Plugins',
@@ -64,8 +64,9 @@ export const MissionPage: React.FC = () => {
           </p>
           <p className="text-sm sm:text-[15px] text-alabaster leading-relaxed">
             Our long-term objective is broad, low-cost scientific innovation—building self-funding
-            engineering tools and creator software that finance ambitious, verifiable research
-            across quantum error correction, formally safe autonomy, optics, and human health.
+            software across <strong className="text-ivory">AI safety &amp; cybersecurity</strong>,
+            engineering tools, and creator plugins that finance ambitious, verifiable research in
+            quantum error correction, optics, and human health.
           </p>
         </div>
 

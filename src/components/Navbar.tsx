@@ -10,7 +10,7 @@ interface NavbarProps {
 const NAV_ITEMS: { route: RouteId; label: string; tag?: string }[] = [
   { route: '/', label: 'Sanctum' },
   { route: '/research', label: 'Research', tag: 'Zenodo' },
-  { route: '/engineering', label: 'Engineering', tag: 'Prosumer' },
+  { route: '/engineering', label: 'AI Safety & Eng', tag: 'Cybersecurity' },
   { route: '/studio', label: 'Creator Studio', tag: '3D / Plugins' },
   { route: '/mission', label: 'Mission' },
 ];
